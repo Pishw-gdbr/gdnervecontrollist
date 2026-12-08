@@ -6,6 +6,73 @@
   <title>Nerve Control Levels List</title>
 </head>
 
+<style>
+    body {
+      background-color: #121214;
+      color: #e1e1e6;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ffffff;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #a8a8b3;
+      font-size: 1.1rem;
+      font-weight: normal;
+      margin-top: 0;
+      margin-bottom: 40px;
+    }
+
+    ol {
+      list-style: none;
+      padding: 0;
+      counter-reset: level-rank;
+    }
+
+    li {
+      counter-increment: level-rank;
+      background-color: #202024;
+      border: 1px solid #323238;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    li img {
+      border-radius: 6px;
+      display: block;
+    }
+
+    .level-info h3 {
+      margin: 0 0 8px 0;
+      font-size: 1.4rem;
+      color: #ffffff;
+    }
+
+    /* Adiciona o #1 automaticamente antes do nome do nível */
+    .level-info h3::before {
+      content: "#" counter(level-rank) " - ";
+      color: #8257e5;
+    }
+
+    .level-info p {
+      margin: 0;
+      color: #a8a8b3;
+      font-size: 0.95rem;
+    }
+</style>
+
 <body>
   <h1>The Geometry Dash Nerve Control Levels List</h1>
   <h2>Where some random ppl list level by its nerve control</h2>
